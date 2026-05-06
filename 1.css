@@ -1,0 +1,41 @@
+body {
+background: #f5f7fa;
+font-family: Arial, sans-serif;
+}
+
+.card {
+width: 70%;
+border-radius: 12px;
+margin: auto;
+}
+
+#loginCard,#signupCard{
+max-width: 500px;
+margin: auto;
+padding:8px 15px;
+}
+.hidden {
+display: none;
+}
+
+.option-btn {
+width: 100%;
+margin-bottom: 10px;
+}
+
+
+.correct {
+background-color: #28a745 !important;
+color: white;
+}
+
+.wrong {
+background-color: #dc3545 !important;
+color: white;
+}
+
+.correct-text {
+margin-top: 10px;
+font-weight: bold;
+color: #28a745;
+}
